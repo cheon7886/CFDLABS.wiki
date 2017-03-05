@@ -1,4 +1,9 @@
-# Finite Difference Method
+# Discretization Method
+Page for Various Discretization Method
+
+## Central Differencing Scheme
+
+## Upwind Differencing Scheme
 
 * Wiggles of Central Difference Method Versus Upwind Method
 (img)  
